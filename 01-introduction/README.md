@@ -15,4 +15,5 @@ Azlan, N. I. (2019). *Car rental service system web application* [Bachelor's the
 
 Ogbiti, J. T., & Aaron, W. (2024). Development of a web-based car rental management system. *Science World Journal*. https://www.ajol.info/index.php/swj/article/view/280923
 
-Thakur, A. (n.d.). *Car rental system*. ResearchGate. https://www.researchgate.net/publication/353174644
+Thakur, A. (n.d.). *Car rental system*. ResearchGate. 
+https://www.researchgate.net/publication/353174644
